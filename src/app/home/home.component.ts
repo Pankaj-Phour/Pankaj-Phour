@@ -39,8 +39,8 @@ export class HomeComponent  {
 
   projects: any = [
     {
-      title: 'Hotel Management',
-      description: 'A full-stack hotel management solution with room booking, food orders, expense management and revenue insights functionality, payment integration, and admin dashboard.',
+      title: 'Hotel Management System',
+      description: 'A full-stack hotel management application featuring room reservations, food ordering, expense tracking, payment integration and an administrative dashboard with revenue insights.',
       image: 'assets/images/projects/hotel-management1.jpg',
       technologies: ['Angular', 'Node.js', 'MongoDB', 'Razorpay'],
       liveUrl: '',
@@ -69,8 +69,8 @@ export class HomeComponent  {
       timeline: '1 month',
     },
     {
-      title: 'Gym management',
-      description: 'A full-stack Gym management solution with workout section, user login, Schedule details and revenue insights functionality, payment integration, and admin dashboard.',
+      title: 'Gym Management System',
+      description: 'A full-stack gym management application for managing memberships, workout schedules, payments, user accounts and administrative reporting.',
       image: 'assets/images/projects/gym-management1.jpg',
       technologies: ['Angular', 'TypeScript', 'MongoDB', 'Node.js'],
       liveUrl: '',
